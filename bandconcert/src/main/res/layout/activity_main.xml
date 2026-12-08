@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- 포스터 배경 이미지 -->
+    <ImageView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:src="@drawable/poster"
+        android:scaleType="centerCrop"/>
+
+    <!-- 어두운 오버레이 (하단만 어둡게) -->
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="#88000000"/>
+
+    <!-- 콘텐츠 영역 - 하단 정렬 -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:gravity="bottom|center_horizontal"
+        android:padding="24dp"
+        android:paddingBottom="48dp">
+
+        <!-- 공연 부제 -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="2026 - 1 들불 여름 정기공연"
+            android:textSize="15sp"
+            android:textColor="#dddddd"
+            android:layout_marginBottom="4dp"/>
+
+        <!-- 공연 날짜 -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="2026.06.28 (SUN)  5:00 PM"
+            android:textSize="15sp"
+            android:textColor="#dddddd"
+            android:layout_marginBottom="4dp"/>
+
+        <!-- 공연 장소 -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="신촌 몽향"
+            android:textSize="15sp"
+            android:textColor="#dddddd"
+            android:layout_marginBottom="24dp"/>
+
+        <!-- D-day -->
+        <TextView
+            android:id="@+id/tv_dday"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="D - ?"
+            android:textSize="64sp"
+            android:textColor="#e94560"
+            android:textStyle="bold"
+            android:layout_marginBottom="32dp"/>
+
+        <!-- 셋리스트 버튼 -->
+        <Button
+            android:id="@+id/btn_setlist"
+            android:layout_width="280dp"
+            android:layout_height="56dp"
+            android:text="🎵 SETLIST"
+            android:textSize="16sp"
+            android:backgroundTint="#e94560"
+            android:layout_marginBottom="16dp"/>
+
+        <!-- 장소 안내 버튼 -->
+        <Button
+            android:id="@+id/btn_venue"
+            android:layout_width="280dp"
+            android:layout_height="56dp"
+            android:text="📍 공연 장소 안내"
+            android:textSize="16sp"
+            android:backgroundTint="#CC0f3460"/>
+
+    </LinearLayout>
+
+</FrameLayout>

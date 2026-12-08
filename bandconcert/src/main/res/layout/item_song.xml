@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:padding="16dp"
+    android:gravity="center_vertical"
+    android:background="#16213e"
+    android:layout_marginBottom="2dp">
+
+    <!-- 순서 번호 -->
+    <TextView
+        android:id="@+id/tv_order"
+        android:layout_width="40dp"
+        android:layout_height="wrap_content"
+        android:text="1."
+        android:textSize="16sp"
+        android:textColor="#e94560"
+        android:textStyle="bold"/>
+
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:orientation="vertical">
+
+        <!-- 곡 제목 -->
+        <TextView
+            android:id="@+id/tv_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="곡 제목"
+            android:textSize="16sp"
+            android:textColor="#ffffff"
+            android:textStyle="bold"/>
+
+        <!-- 아티스트 -->
+        <TextView
+            android:id="@+id/tv_artist"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="아티스트"
+            android:textSize="13sp"
+            android:textColor="#aaaacc"
+            android:layout_marginTop="2dp"/>
+
+    </LinearLayout>
+
+    <!-- 오른쪽 화살표 -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="›"
+        android:textSize="24sp"
+        android:textColor="#555577"/>
+
+</LinearLayout>
